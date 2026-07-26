@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "id": "cfdi_01hfixtureulid0000000000",
+  "status": "stamped",
+  "mock_pac": true,
+  "uuid": "A1B2C3D4-E5F6-4789-8ABC-DEF012345678",
+  "idempotency_key": "fixture-idem-key",
+  "totals": {
+    "subtotal": 100.0,
+    "tax": 16.0,
+    "total": 116.0,
+    "lines": 1
+  },
+  "warnings": [
+    "MOCK_PAC: UUID sintético; no se llamó al PAC."
+  ],
+  "xml_base64": null,
+  "pdf_base64": null,
+  "plan": null,
+  "credit": null,
+  "message": "Stamp stub OK (UUID sintético). Sustituir por engine + PAC en siguientes sprints."
+}

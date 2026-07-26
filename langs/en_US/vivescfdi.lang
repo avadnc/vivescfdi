@@ -1,0 +1,87 @@
+# Translation file — en_US
+
+#
+# Generic
+#
+ModuleVivesCfdiName = Vives CFDI Cloud
+ModuleVivesCfdiDesc = Thin Dolibarr connector → CFDI Cloud (VivesCloud). Fiscal engine and PAC live in the cloud.
+VivesCfdiDescription = CFDI Cloud connector: preview and stamp via VivesCloud API (demo or production).
+
+#
+# Admin page
+#
+VivesCfdiSetup = Vives CFDI setup
+Settings = Settings
+VivesCfdiSetupPage = Connection to VivesCloud CFDI Cloud. Lab: demo-cfdi.vivescloud.com (mock PAC).
+VivesCfdiSectionConnection = CFDI Cloud connection
+VIVESCFDI_API_BASE = API base URL
+VIVESCFDI_API_BASETooltip = Lab example: https://demo-cfdi.vivescloud.com/api/v1 — prod: https://www.vivescloud.com/api/v1
+VIVESCFDI_API_KEY = API Key (Bearer)
+VIVESCFDI_API_KEYTooltip = Dev or tenant token. Never commit to git.
+VIVESCFDI_TIMEOUT = HTTP timeout (seconds)
+VIVESCFDI_TIMEOUTTooltip = Max wait per Cloud request.
+VIVESCFDI_ALLOW_HTTP = Allow HTTP (local lab only)
+VIVESCFDI_ALLOW_HTTPTooltip = Default is HTTPS only. Enable only for local stubs.
+VIVESCFDI_ENABLED = Enable CFDI Cloud actions
+VIVESCFDI_BLOCK_IF_STAMPED = Block re-stamp if UUID present
+VIVESCFDI_COEXIST_WITH_CFDIXML = Coexist with cfdixml (show both)
+VivesCfdiTestConnection = Test connection (health)
+VivesCfdiHealthOk = Connection OK — version %s, mock_pac=%s, env=%s
+VivesCfdiHealthKo = Connection failed: %s
+VivesCfdiMockDisclaimer = Warning: on demo with mock PAC the UUID is synthetic and NOT valid for SAT.
+
+#
+# Extrafields facture
+#
+VivesCfdiExtraUuid = CFDI Cloud UUID
+VivesCfdiExtraStatus = CFDI Cloud status
+VivesCfdiExtraCloudId = Cloud ID
+VivesCfdiExtraError = CFDI Cloud error
+VivesCfdiExtraStampDate = Cloud stamp date
+VivesCfdiExtraMock = Mock stamp
+VivesCfdiExtraXmlPath = Cloud XML path
+
+#
+# Invoice actions (Phase 5)
+#
+VivesCfdiPreview = Preview CFDI Cloud
+VivesCfdiStamp = Stamp CFDI Cloud
+VivesCfdiStampWithCsd = Stamp with CSD (optional)
+VivesCfdiStampWithCsdHelp = Only if Cloud issuer vault has no CSD. Normally not needed: CSD lives in VivesCloud/Finkok, not Dolibarr.
+VivesCfdiAlreadyStamped = This invoice already has a CFDI Cloud UUID. Re-stamp blocked.
+VivesCfdiInvoiceNotValidated = Only a validated invoice can be stamped.
+VivesCfdiPreviewOk = Preview OK. Subtotal %s, tax %s, total %s.
+VivesCfdiStampOk = Stamp OK. UUID: %s
+VivesCfdiStampError = Stamp error: %s
+VivesCfdiStampConfirm = Stamp now
+VivesCfdiCsdCer = CSD file (.cer)
+VivesCfdiCsdKey = Private key (.key)
+VivesCfdiCsdPassphrase = Key passphrase
+VivesCfdiCsdRequired = Cloud has no issuer CSD in vault. Attach .cer/.key only as override (not stored in Dolibarr) or configure the emitter in VivesCloud.
+VivesCfdiCsdEphemeralHelp = <strong>Optional.</strong> Normal flow uses the issuer CSD in VivesCloud (PartnerEmitter vault / Finkok). This form only sends CSD in memory for this stamp if the vault is unavailable.
+VivesCfdiSectionIssuer = Default issuer (lab / override)
+VIVESCFDI_ISSUER_RFCTooltip = Issuer RFC for Cloud (e.g. XIQB891116QE4 Berenice demo)
+VIVESCFDI_ISSUER_REGIMETooltip = SAT tax regime (Berenice = 612)
+VivesCfdiFilesSaved = CFDI XML/PDF saved under the invoice linked files.
+VivesCfdiFilesSaveError = Could not save XML/PDF: %s
+VivesCfdiNoXmlInResponse = Stamp OK but API returned no XML (empty xml_base64).
+VivesCfdiPdfMissing = XML saved, but PDF could not be generated (TCPDF).
+VivesCfdiAjaxWorking = Working…
+VivesCfdiAjaxPreviewWorking = Running CFDI Cloud preview…
+VivesCfdiAjaxStampWorking = Stamping via CFDI Cloud (PAC)… do not close this window.
+VivesCfdiAjaxNetworkError = Network error or invalid response
+VivesCfdiSimError = Simulate CFDI error
+VivesCfdiSimErrorHelp = Lab: show how a PAC error appears on the invoice card (no PAC call).
+VivesCfdiSimErrorBanner = Simulated error for UX testing (nothing was sent to the PAC).
+
+#
+# About page
+#
+About = About
+VivesCfdiAbout = About Vives CFDI Cloud
+VivesCfdiAboutPage = Connector module. Fiscal engine lives in VivesCloud (not in this zip).
+
+#
+# Home
+#
+VivesCfdiArea = Home Vives CFDI

@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "service": "cfdi-cloud",
+  "version": "0.1.0-stub",
+  "env": "demo",
+  "mock_pac": true,
+  "app_url": "https://demo-cfdi.vivescloud.com"
+}

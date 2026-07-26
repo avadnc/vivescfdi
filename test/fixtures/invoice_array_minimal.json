@@ -1,0 +1,50 @@
+{
+  "id": 17,
+  "ref": "FA2607-0017",
+  "type": 0,
+  "status": 1,
+  "entity": 1,
+  "date": 1753444800,
+  "multicurrency_code": "MXN",
+  "mode_reglement_code": "CB",
+  "cond_reglement_code": "RECEP",
+  "total_ht": 100.0,
+  "total_tva": 16.0,
+  "total_ttc": 116.0,
+  "issuer": {
+    "rfc": "AAA010101AAA",
+    "name": "EMISOR DEMO SA DE CV",
+    "zip": "06600",
+    "regime": "601"
+  },
+  "receiver": {
+    "rfc": "XAXX010101000",
+    "name": "PUBLICO EN GENERAL",
+    "zip": "06600",
+    "regime": "616",
+    "cfdi_use": "S01"
+  },
+  "lines": [
+    {
+      "desc": "Producto demo",
+      "qty": 1,
+      "subprice": 100.0,
+      "total_ht": 100.0,
+      "tva_tx": 16.0,
+      "total_tva": 16.0,
+      "product_type": 0,
+      "fk_product": 0,
+      "ref": "",
+      "product_ref": "",
+      "array_options": {
+        "options_claveprodserv": "01010101",
+        "options_claveunidad": "H87"
+      }
+    }
+  ],
+  "serie": "A",
+  "folio": "1",
+  "payment_form": "03",
+  "payment_method": "PUE",
+  "cfdi_use": "G03"
+}

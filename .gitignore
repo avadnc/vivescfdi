@@ -1,0 +1,25 @@
+﻿# Generated / packages
+/build/*.zip
+/bin/
+/vendor/
+/dev/bin
+# Docs build
+/build/doxygen/
+/doc/code/
+/doc/user/build
+# IDE
+.settings/
+.buildpath/
+.project
+.idea/
+# Tests cache
+test/.phpunit.result.cache
+# Secrets / local
+.env
+.env.*
+*.pem
+*.key
+*.cer
+# OS
+.DS_Store
+Thumbs.db

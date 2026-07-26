@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "status": "preview",
+  "mock_pac": true,
+  "idempotency_key": "fixture-idem-key",
+  "totals": {
+    "subtotal": 100.0,
+    "tax": 16.0,
+    "total": 116.0,
+    "lines": 1
+  },
+  "warnings": [
+    "MOCK_PAC: UUID sintético; no se llamó al PAC."
+  ],
+  "echo": {
+    "document": {
+      "type": "I",
+      "serie": "A",
+      "folio": "1",
+      "currency": "MXN"
+    },
+    "lines_count": 1
+  },
+  "message": "Preview stub OK. No CFDI was generated yet (engine pending)."
+}

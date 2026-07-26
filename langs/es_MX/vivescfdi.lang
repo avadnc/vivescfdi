@@ -1,0 +1,87 @@
+# Translation file — es_MX
+
+#
+# Generic
+#
+ModuleVivesCfdiName = Vives CFDI Cloud
+ModuleVivesCfdiDesc = Connector delgado Dolibarr → CFDI Cloud (VivesCloud). El motor fiscal y el PAC viven en la nube.
+VivesCfdiDescription = Connector CFDI Cloud: preview y timbrado vía API VivesCloud (demo o producción).
+
+#
+# Admin page
+#
+VivesCfdiSetup = Configuración Vives CFDI
+Settings = Parámetros
+VivesCfdiSetupPage = Conexión al servicio CFDI Cloud de VivesCloud. Lab: demo-cfdi.vivescloud.com (mock PAC).
+VivesCfdiSectionConnection = Conexión CFDI Cloud
+VIVESCFDI_API_BASE = URL base de la API
+VIVESCFDI_API_BASETooltip = Ejemplo lab: https://demo-cfdi.vivescloud.com/api/v1 — prod: https://www.vivescloud.com/api/v1
+VIVESCFDI_API_KEY = API Key (Bearer)
+VIVESCFDI_API_KEYTooltip = Token de desarrollo o del tenant. No commitear en git.
+VIVESCFDI_TIMEOUT = Timeout HTTP (segundos)
+VIVESCFDI_TIMEOUTTooltip = Tiempo máximo de espera por petición al Cloud.
+VIVESCFDI_ALLOW_HTTP = Permitir HTTP (solo lab local)
+VIVESCFDI_ALLOW_HTTPTooltip = Por defecto solo HTTPS. Active solo para stubs locales.
+VIVESCFDI_ENABLED = Habilitar acciones CFDI Cloud
+VIVESCFDI_BLOCK_IF_STAMPED = Bloquear re-timbre si ya hay UUID
+VIVESCFDI_COEXIST_WITH_CFDIXML = Coexistir con cfdixml (mostrar ambos)
+VivesCfdiTestConnection = Probar conexión (health)
+VivesCfdiHealthOk = Conexión OK — versión %s, mock_pac=%s, env=%s
+VivesCfdiHealthKo = Fallo de conexión: %s
+VivesCfdiMockDisclaimer = Aviso: en demo con mock PAC el UUID es sintético y NO es válido ante el SAT.
+
+#
+# Extrafields facture
+#
+VivesCfdiExtraUuid = UUID CFDI Cloud
+VivesCfdiExtraStatus = Estado CFDI Cloud
+VivesCfdiExtraCloudId = ID Cloud
+VivesCfdiExtraError = Error CFDI Cloud
+VivesCfdiExtraStampDate = Fecha timbre Cloud
+VivesCfdiExtraMock = Timbre mock
+VivesCfdiExtraXmlPath = Ruta XML Cloud
+
+#
+# Invoice actions (Fase 5)
+#
+VivesCfdiPreview = Preview CFDI Cloud
+VivesCfdiStamp = Timbrar CFDI Cloud
+VivesCfdiStampWithCsd = Timbrar con CSD (opcional)
+VivesCfdiStampWithCsdHelp = Solo si el vault Cloud del emisor no tiene CSD. Normalmente no se pide: el CSD vive en VivesCloud/Finkok, no en Dolibarr.
+VivesCfdiAlreadyStamped = Esta factura ya tiene UUID CFDI Cloud. Re-timbre bloqueado.
+VivesCfdiInvoiceNotValidated = Solo se puede timbrar una factura validada.
+VivesCfdiPreviewOk = Preview OK. Subtotal %s, IVA %s, total %s.
+VivesCfdiStampOk = Timbrado OK. UUID: %s
+VivesCfdiStampError = Error al timbrar: %s
+VivesCfdiStampConfirm = Timbrar ahora
+VivesCfdiCsdCer = Archivo CSD (.cer)
+VivesCfdiCsdKey = Archivo llave (.key)
+VivesCfdiCsdPassphrase = Contraseña de la llave
+VivesCfdiCsdRequired = Cloud no tiene CSD del emisor en vault. Adjunte .cer/.key solo como override (no se guardan en Dolibarr) o configure el emisor en VivesCloud.
+VivesCfdiCsdEphemeralHelp = <strong>Uso opcional.</strong> El flujo normal usa el CSD del emisor en VivesCloud (vault PartnerEmitter / registro Finkok). Este formulario solo envía CSD en memoria para este timbrado si el vault no está disponible.
+VivesCfdiSectionIssuer = Emisor por defecto (lab / override)
+VIVESCFDI_ISSUER_RFCTooltip = RFC del emisor hacia Cloud (ej. XIQB891116QE4 Berenice demo)
+VIVESCFDI_ISSUER_REGIMETooltip = Régimen fiscal SAT del emisor (Berenice = 612)
+VivesCfdiFilesSaved = XML/PDF del CFDI guardados en Archivos vinculados de la factura.
+VivesCfdiFilesSaveError = No se pudieron guardar XML/PDF: %s
+VivesCfdiNoXmlInResponse = Timbrado OK pero la API no devolvió XML (xml_base64 vacío).
+VivesCfdiPdfMissing = XML guardado, pero no se pudo generar el PDF (TCPDF).
+VivesCfdiAjaxWorking = Procesando…
+VivesCfdiAjaxPreviewWorking = Generando preview CFDI Cloud…
+VivesCfdiAjaxStampWorking = Timbrando en CFDI Cloud (PAC)… no cierre esta ventana.
+VivesCfdiAjaxNetworkError = Error de red o respuesta inválida
+VivesCfdiSimError = Simular error CFDI
+VivesCfdiSimErrorHelp = Laboratorio: muestra cómo se ve un error del PAC en la ficha (no llama al PAC).
+VivesCfdiSimErrorBanner = Error simulado para prueba de UX (no se envió nada al PAC).
+
+#
+# About page
+#
+About = Acerca de
+VivesCfdiAbout = Acerca de Vives CFDI Cloud
+VivesCfdiAboutPage = Módulo connector. Motor fiscal en VivesCloud (no en este zip).
+
+#
+# Home
+#
+VivesCfdiArea = Inicio Vives CFDI

@@ -1,0 +1,56 @@
+{
+  "document": {
+    "type": "I",
+    "serie": "A",
+    "folio": "1",
+    "currency": "MXN",
+    "payment_form": "03",
+    "payment_method": "PUE",
+    "cfdi_use": "G03",
+    "date": "2026-07-25T12:00:00"
+  },
+  "issuer": {
+    "rfc": "AAA010101AAA",
+    "name": "EMISOR DEMO SA DE CV",
+    "zip": "06600",
+    "regime": "601"
+  },
+  "receiver": {
+    "rfc": "XAXX010101000",
+    "name": "PUBLICO EN GENERAL",
+    "zip": "06600",
+    "regime": "616",
+    "cfdi_use": "S01"
+  },
+  "lines": [
+    {
+      "description": "Producto demo",
+      "qty": 1,
+      "unit_price": 100.0,
+      "amount": 100.0,
+      "unit": "H87",
+      "product_key": "01010101",
+      "taxes": [
+        {
+          "type": "IVA",
+          "factor": "Tasa",
+          "rate": 0.16,
+          "base": 100.0,
+          "amount": 16.0
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "subtotal": 100.0,
+    "tax": 16.0,
+    "total": 116.0
+  },
+  "meta": {
+    "source": "dolibarr",
+    "module": "vivescfdi",
+    "entity": 1,
+    "facture_id": 17,
+    "facture_ref": "FA2607-0017"
+  }
+}
